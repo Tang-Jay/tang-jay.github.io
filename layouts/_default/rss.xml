@@ -20,7 +20,7 @@
       <guid>{{ .Permalink }}</guid>
       <description>
         {{ `<![CDATA[` | safeHTML }}
-        {{ (replaceRE "\v" "" .Content) | safeHTML }}
+        {{ (replaceRE "\v" "" (partial "note-content.html" .Content)) | safeHTML }}
         {{ if eq .Section "en" }}
         {{ (printf "<script>location.href='%s';</script>" .Permalink) | safeHTML }}
         {{ end }}

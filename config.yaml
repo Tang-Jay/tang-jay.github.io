@@ -33,7 +33,7 @@ menu:
 
 params:
   description: "Personal website of Tan Jay; 唐洁的个人网站"
-  footer: "&copy; Tan Jay 2022 ｜ tanjay@foxmail.com "
+  footer: "&copy; Tan Jay 2021–{Year} ｜ tanjay@foxmail.com "
   disqusURL: "https://tang-jay.github.io/"
   customJS:
     - "fix-toc.js"

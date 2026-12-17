@@ -1,7 +1,7 @@
 {{ partial "header.html" . }}
 
 {{ if .Content }}
-{{ .Content }}
+{{ partial "note-content.html" .Content }}
 {{ end }}
 {{ if (or .Params.list_pages (not .Content)) }}
 <div class="archive">

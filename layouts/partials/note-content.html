@@ -1,0 +1,3 @@
+{{- /* Obsidian uses vault paths. Hugo publishes static/ at the site root. */ -}}
+{{- $root := "" | relURL -}}
+{{- return (replaceRE `(<(?:img|a)\b[^<>]*?\s(?:src|href)=")/static/(images|pdfs)/` (printf "${1}%s${2}/" $root) . | safeHTML) -}}

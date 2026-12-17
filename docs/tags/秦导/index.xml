@@ -70,37 +70,6 @@
     
     
     <item>
-      <title>空间文献摘录</title>
-      <link>https://tang-jay.github.io/cn/2022/10/21/spamodel/</link>
-      <pubDate>Fri, 21 Oct 2022 00:00:00 +0000</pubDate>
-      <author>Tan Jay</author>
-      <guid>https://tang-jay.github.io/cn/2022/10/21/spamodel/</guid>
-      <description>
-        <![CDATA[
-        <h2 id="空间模型">空间模型</h2>
-<h3 id="秦永松-https-xueshu-zidianzhan-net-scholar-hl-zh-cn-as-sdt-0-2c5-q-ys-qin-empirical-likelihood-btng"><a href="https://xueshu.zidianzhan.net/scholar?hl=zh-CN&amp;as_sdt=0%2C5&amp;q=YS+Qin+empirical+likelihood&amp;btnG=">秦永松</a></h3>
-<p><code>2021</code> <a href="/papers/SpaModel/QinYS-2021-1.pdf"><code>含空间误差项的空间自回归模型的经验似然</code></a></p>
-<blockquote>
-<p>经验似然方法成功应用空间模型的奠基之作。</p>
-</blockquote>
-<p><code>2021</code> <a href="/papers/SpaModel/QinYS-2021-2.pdf"><code>三种空间截面数据模型的GMM与经验似然</code></a></p>
-<p><code>2022</code> <a href="/papers/SpaModel/QinYS-2022.pdf"><code>空间计量经济模型的经验似然研究进展</code></a></p>
-<blockquote>
-<p>这是一篇经验似然方法应用于空间模型的综述。</p>
-</blockquote>
-<h3 id="李英华">李英华</h3>
-<p><code>2020</code> <a href="/papers/SpaModel/LiYH-2020.pdf"><code>含空间误差项的面板数据模型的经验似然</code></a></p>
-<p><code>2021</code> <a href="/papers/SpaModel/LiYH-2021.pdf"><code>含空间误差项的非参数回归模型的经验似然</code></a></p>
-<p><code>2022</code> <a href="/papers/SpaModel/LiYH-2022.pdf"><code>含空间误差项的动态面板数据模型的经验似然</code></a></p>
-
-        
-        ]]>
-      </description>
-    </item>
-    
-    
-    
-    <item>
       <title>都在同一天</title>
       <link>https://tang-jay.github.io/cn/2022/10/19/day/</link>
       <pubDate>Wed, 19 Oct 2022 00:00:00 +0000</pubDate>
@@ -117,41 +86,6 @@
 <!--
 哪种苦更苦，生活的苦？学术的苦？我觉得是心里苦更苦。所以希望他们心中不苦。
 -->
-        
-        ]]>
-      </description>
-    </item>
-    
-    
-    
-    <item>
-      <title>秦导推荐</title>
-      <link>https://tang-jay.github.io/cn/2022/09/21/qinrecom/</link>
-      <pubDate>Wed, 21 Sep 2022 00:00:00 +0000</pubDate>
-      <author>Tan Jay</author>
-      <guid>https://tang-jay.github.io/cn/2022/09/21/qinrecom/</guid>
-      <description>
-        <![CDATA[
-        <h2 id="老师手稿">老师手稿</h2>
-<ul>
-<li><a href="/papers/QinRecom/Qin-1.pdf">统计模拟和实证介绍</a> <a href="/papers/QinRecom/Qin-1-code.R"><code>CODE</code></a></li>
-</ul>
-<h2 id="写作推荐">写作推荐</h2>
-<ul>
-<li><a href="/papers/QinRecom/Abstra-1.pdf">范文 1</a></li>
-<li><a href="/papers/QinRecom/Abstra-2.pdf">范文 2</a></li>
-</ul>
-<h2 id="经济类">经济类</h2>
-<p>来自<a href="www.must.edu.mo/cn/msb/staff">澳门科技大学老师主页</a>。</p>
-<ul>
-<li><a href="/papers/QinRecom/Lin-1.pdf"><code>PDF1</code></a></li>
-<li><a href="/papers/QinRecom/Lin-2.pdf"><code>PDF2</code></a></li>
-<li><a href="/papers/QinRecom/Lin-3.pdf"><code>PDF3</code></a></li>
-<li><a href="/papers/QinRecom/Lin-4.pdf"><code>PDF4</code></a></li>
-<li><a href="/papers/QinRecom/Lin-5.pdf"><code>PDF5</code></a></li>
-<li><a href="/papers/QinRecom/Lin-6.pdf"><code>PDF6</code></a></li>
-</ul>
-
         
         ]]>
       </description>

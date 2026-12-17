@@ -10,5 +10,5 @@ disable_comments: true
 ---
 
 <p style="text-align: center;">
-	<img src="/images/1130.jpg" alt="WechatIMG435" style="zoom:30%;" />
+	<img src="/static/images/1130.jpg" alt="WechatIMG435" style="zoom:30%;" />
 </p>

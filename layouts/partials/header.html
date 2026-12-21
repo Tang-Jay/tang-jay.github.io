@@ -4,11 +4,10 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {{ if .IsPage }}
-    {{ $shareTitle := printf "%s - %s" .Title .Site.Params.author.en }}
-    <title>{{ $shareTitle }}</title>
-    <meta property="og:title" content="{{ $shareTitle }}">
+    <title>{{ .Title }}</title>
+    <meta property="og:title" content="{{ .Title }}">
     <meta property="og:site_name" content="{{ .Site.Params.author.en }}">
-    <meta name="twitter:title" content="{{ $shareTitle }}">
+    <meta name="twitter:title" content="{{ .Title }}">
     {{ else if eq .RelPermalink "/" }}
     <title>{{ .Site.Title }}</title>
     <meta property="og:title" content="{{ .Site.Title }}">
@@ -19,7 +18,11 @@
     {{ end }}
     <meta name="twitter:card" content="summary">
 
-    {{ if .IsHome }}
+    {{ if .IsPage }}
+    <meta name="description" content="{{ .Site.Params.author.en }}">
+    <meta property="og:description" content="{{ .Site.Params.author.en }}">
+    <meta name="twitter:description" content="{{ .Site.Params.author.en }}">
+    {{ else if .IsHome }}
     <meta name="description" content="{{ .Site.Params.description }}">
     {{ else }}
       {{ with .Description }}
@@ -30,7 +33,6 @@
       {{ with ($.Scratch.Get "summary") }}
       <meta name="description" content="{{ . }}">
       <meta property="og:description" content="{{ . }}">
-      {{ if $.IsPage }}<meta name="twitter:description" content="{{ . }}">{{ end }}
       {{ end }}
     {{ end }}
 
